@@ -4,7 +4,7 @@ Aplicación web desarrollada en **React** que consume la [Rick and Morty API](ht
 
 ---
 
-## 🚀 ¿Cómo ejecutarla?
+##  ¿Cómo ejecutarla?
 
 ### Requisitos previos
 
@@ -32,7 +32,7 @@ npm run preview
 
 ---
 
-## 🌐 API utilizada
+##  API utilizada
 
 **Rick and Morty API** — [https://rickandmortyapi.com/](https://rickandmortyapi.com/)
 
@@ -44,7 +44,7 @@ npm run preview
 
 ---
 
-## 🎮 ¿Cómo usar la app?
+##  ¿Cómo usar la app?
 
 1. Al abrir la app se cargan los primeros 20 personajes desde la API
 2. Haz **click en cualquier personaje** para ver su modelo 3D en el panel lateral
@@ -56,7 +56,7 @@ npm run preview
 
 ---
 
-## 🗂️ Componentes principales
+##  Componentes principales
 
 ### `App.jsx`
 Componente raíz. Maneja el fetch a la API, los estados globales (`loading`, `error`, `characters`, `selectedCharacter`), la lógica de filtros y favoritos, y el layout general.
@@ -72,7 +72,7 @@ Componentes de UI para los estados intermedios de la aplicación.
 
 ---
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 - [React 18](https://react.dev/)
 - [Vite](https://vitejs.dev/)
