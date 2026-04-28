@@ -1,0 +1,74 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d0d0d;
+  font-family: sans-serif;
+  color: #fff;
+}
+
+/* Scrollbar del grid */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #00ffc855;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00ffc8aa;
+}
+
+/* ── RESPONSIVE ── */
+
+/* Desktop: lado a lado (ya lo maneja el inline style de App.jsx) */
+
+/* Tablet */
+@media (max-width: 768px) {
+  /* El flex pasa a columna: 3D arriba, cards abajo */
+  .layout {
+    flex-direction: column !important;
+  }
+
+  /* El modelo 3D ocupa todo el ancho y deja de ser sticky */
+  .model-panel {
+    width: 100% !important;
+    position: static !important;
+  }
+
+  /* Más columnas en tablet */
+  .cards-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)) !important;
+    max-height: none !important;
+    overflow-y: visible !important;
+  }
+}
+
+/* Móvil */
+@media (max-width: 480px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .filters {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .filters input {
+    width: 100% !important;
+  }
+
+  .filters button {
+    width: 100% !important;
+    text-align: left !important;
+  }
+}
